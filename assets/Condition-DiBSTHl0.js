@@ -1,0 +1,1 @@
+import{j as n,R as s}from"./index-CWSgYiFU.js";function t(){const[e,o]=s.useState(!1);return n.jsxs("div",{children:["IfElse Component",n.jsx("button",{onClick:()=>o(!e),children:"Toggle Login"})]})}function r(){return n.jsxs("div",{children:[n.jsx("h1",{children:"Condition Component"}),n.jsx(t,{})]})}export{r as default};
