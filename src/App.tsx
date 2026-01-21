@@ -1,7 +1,9 @@
 import React, { Suspense } from 'react';
+
 import { BrowserRouter, Route, Routes } from 'react-router';
 
 import './App.css';
+
 // import Home from './pages/Home';
 // import ProductDetail from './pages/ProductDetail';
 // import Cart from './pages/Cart';
@@ -11,19 +13,28 @@ import './App.css';
 // import City from './pages/concerts/City';
 // import Trending from './pages/concerts/Trending';
 
-const Home = React.lazy(() => import('./pages/Home'));
-const ProductDetail = React.lazy(() => import('./pages/ProductDetail'));
-const Cart = React.lazy(() => import('./pages/Cart'));
-const Order = React.lazy(() => import('./pages/Order'));
-const NotFound = React.lazy(() => import('./pages/NotFound'));
-const ConcertsHome = React.lazy(() => import('./pages/concerts/ConcertsHome'));
-const City = React.lazy(() => import('./pages/concerts/City'));
-const Trending = React.lazy(() => import('./pages/concerts/Trending'));
+const Home = React.lazy(() => import('@/pages/Home'));
+const ProductDetail = React.lazy(() => import('@/pages/ProductDetail'));
+const Cart = React.lazy(() => import('@/pages/Cart'));
+const Order = React.lazy(() => import('@/pages/Order'));
+const NotFound = React.lazy(() => import('@/pages/NotFound'));
+const ConcertsHome = React.lazy(() => import('@/pages/concerts/ConcertsHome'));
+const City = React.lazy(() => import('@/pages/concerts/City'));
+const Trending = React.lazy(() => import('@/pages/concerts/Trending'));
 //
-const UseCallback = React.lazy(() => import('./pages/UseCallback'));
-const UseMemoExample = React.lazy(() => import('./pages/UseMemoExample'));
-const Condition = React.lazy(() => import('./pages/Condition'));
-const UseEffectExample = React.lazy(() => import('./pages/UseEffectExample'));
+const UseCallback = React.lazy(() => import('@/pages/UseCallback'));
+const UseMemoExample = React.lazy(() => import('@/pages/UseMemoExample'));
+const Condition = React.lazy(() => import('@/pages/Condition'));
+const UseEffectExample = React.lazy(() => import('@/pages/UseEffectExample'));
+const UserListPage = React.lazy(() => import('@/pages/UserListPage'));
+const ContextPage = React.lazy(() => import('@/pages/ContextPage'));
+const ThemeAppPage = React.lazy(() => import('@/pages/ThemeAppPage'));
+const CssPage = React.lazy(() => import('@/pages/CssPage'));
+const TailwindCssPage = React.lazy(() => import('@/pages/TailwindCssPage'));
+const EventPage = React.lazy(() => import('@/pages/EventPage'));
+const KeyPage = React.lazy(() => import('@/pages/KeyPage'));
+const ProductsPage = React.lazy(() => import('@/pages/ProductsPage'));
+const CustomHookPage = React.lazy(() => import('@/pages/CustomHookPage'));
 
 function App() {
   return (
@@ -43,6 +54,16 @@ function App() {
           <Route path="useMemoExample" element={<UseMemoExample />} />
           <Route path="condition" element={<Condition />} />
           <Route path="useEffectExample" element={<UseEffectExample />} />
+          <Route path="user-list" element={<UserListPage />} />
+          <Route path="context-page" element={<ContextPage />} />
+          <Route path="theme-app" element={<ThemeAppPage />} />
+          <Route path="css" element={<CssPage />} />
+          <Route path="tailwind" element={<TailwindCssPage />} />
+          <Route path="event" element={<EventPage />} />
+          <Route path="key" element={<KeyPage />} />
+          <Route path="products" element={<ProductsPage />} />
+          <Route path="custom-hook" element={<CustomHookPage />} />
+          {/* 404 Error */}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
